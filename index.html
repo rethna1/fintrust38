@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinTrust Creations – Premium Template Showcase</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+
+  header {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 30px 20px 30px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .round-logo {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #d4af37, #f1c453, #b8860b);
+    color: #fff;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+    margin: 0 auto 6px;
+  }
+
+  .round-logo:hover { transform: scale(1.05); }
+
+  .logo-initials { font-size: 1.4rem; line-height: 1; }
+  .logo-text { font-size: 0.48rem; line-height: 1.1; font-weight: 500; text-transform: uppercase; margin-top: 1px; }
+
+  header h1 { margin: 0; font-size: 2rem; color: #111; }
+  header p { margin-top: 8px; font-size: 1rem; color: #555; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+  .product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  .product-card {
+    background: #ffffff;
+    border-left: 5px solid #b8860b;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    padding: 20px;
+    max-width: 320px;
+    min-height: 700px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  }
+
+  .product-card img { width: 100%; border-radius: 8px; margin-bottom: 20px; }
+
+  .product-card h3 { color: #b8860b; font-size: 1.3rem; margin-bottom: 12px; }
+  .product-card p { font-size: 0.96rem; color: #555; line-height: 1.55; margin-bottom: 12px; }
+
+  .btn-group { display: flex; flex-direction: column; align-items:center; gap: 8px; margin-top:10px; }
+
+  .price-tag { font-weight:700; font-size:1rem; color:#b8860b; margin-bottom:6px; }
+
+  .btn {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s, color 0.3s;
+    font-size: 0.9rem;
+  }
+
+  .btn-preview {
+    background-color: #fff;
+    color: #b8860b;
+    border: 2px solid #b8860b;
+  }
+
+  .btn-preview:hover {
+    background-color: #b8860b;
+    color: #fff;
+  }
+
+  .btn-buy {
+    background-color: #b8860b;
+    color: #fff;
+    border: 2px solid #b8860b;
+  }
+
+  .btn-buy:hover { background-color: #a1750c; }
+
+  iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: auto;
+  }
+
+  iframe:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  }
+
+  .disclaimer {
+    background: #fff;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    font-size: 0.92rem;
+    color: #555;
+    text-align: justify;
+    line-height: 1.6;
+  }
+
+  footer {
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+    color: #777;
+  }
+
+  .footer-line { margin-top: 8px; font-size: 13px; color: #999; }
+
+  .chat-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: linear-gradient(135deg, #f1c453, #d4af37);
+    color: #000;
+    padding: 12px 26px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .chat-float:hover {
+    background: linear-gradient(135deg, #d4af37, #b8860b);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  @media (max-width: 600px) {
+    .product-card { min-height: auto; }
+    .round-logo { width: 60px; height: 60px; }
+    iframe { height: 350px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="round-logo">
+    <span class="logo-initials">FC</span>
+    <span class="logo-text">FinTrust Creations</span>
+  </div>
+  <h1>FinTrust Creations</h1>
+  <p>Premium, ready-to-use HTML templates crafted for financial professionals and distributors.</p>
+</header>
+
+<section class="product-container">
+
+  <!-- SIP Planner -->
+  <div class="product-card">
+    <iframe src="https://rethna1.github.io/fintrust22/" title="SIP Planner Live Preview"></iframe>
+    <h3>SIP Planner Template</h3>
+    <p>Professional SIP calculator landing page for mutual fund advisors — elegant, mobile-friendly, and client-focused.</p>
+    <div class="btn-group">
+      <span class="price-tag">Price: ₹499</span>
+      <a href="https://rethna1.github.io/fintrust29/" class="btn btn-preview" target="_blank">Full Preview</a>
+      <a href="https://forms.gle/Jqi6MnZ9vHq2vVL49" class="btn btn-buy" target="_blank">Buy Now</a>
+    </div>
+  </div>
+
+  <!-- SWP Planner -->
+  <div class="product-card">
+    <iframe src="https://rethna1.github.io/fintrust23/" title="SWP Planner Live Preview"></iframe>
+    <h3>SWP Planner Template</h3>
+    <p>A systematic withdrawal planner to illustrate returns, withdrawals, and year-wise projections — ideal for retired or income-focused investors.</p>
+    <div class="btn-group">
+      <span class="price-tag">Price: ₹499</span>
+      <a href="https://rethna1.github.io/fintrust30/" class="btn btn-preview" target="_blank">Full Preview</a>
+      <a href="https://forms.gle/Jqi6MnZ9vHq2vVL49" class="btn btn-buy" target="_blank">Buy Now</a>
+    </div>
+  </div>
+
+  <!-- Goal Planner -->
+  <div class="product-card">
+    <iframe src="https://rethna1.github.io/fintrust26/" title="Goal Planner Live Preview"></iframe>
+    <h3>Goal Planner Template</h3>
+    <p>Plan and visualize financial goals — retirement, children’s education, or custom targets — with professional projections.</p>
+    <div class="btn-group">
+      <span class="price-tag">Price: ₹499</span>
+      <a href="https://rethna1.github.io/fintrust31/" class="btn btn-preview" target="_blank">Full Preview</a>
+      <a href="https://forms.gle/Jqi6MnZ9vHq2vVL49" class="btn btn-buy" target="_blank">Buy Now</a>
+    </div>
+  </div>
+
+</section>
+
+<!-- Single permanent disclaimer -->
+<section class="disclaimer">
+  <strong>Disclaimer:</strong> These planners are for educational and illustrative purposes only. Actual performance and returns depend on market conditions. Mutual fund investments are subject to market risks; please read all scheme-related documents carefully before investing.
+</section>
+
+<footer>
+  <div>For premium templates or customization – WhatsApp: +91 85908 58767</div>
+  <div class="footer-line">© <span id="year"></span> FinTrust Creations | All Rights Reserved</div>
+</footer>
+
+<a href="https://wa.me/918590858767?text=Hi%20FinTrust%20Creations,%20I%20am%20interested%20in%20your%20premium%20templates." 
+   class="chat-float" target="_blank" rel="noopener noreferrer">
+   ✨ Chat on WhatsApp
+</a>
+
+<script>
+  // Auto-update year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
